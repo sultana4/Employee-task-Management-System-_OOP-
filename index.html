@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Task Manager</title>
+    <style>
+        /* General design for the entire page */
+        body { font-family: Arial, sans-serif; background-color: #f4f4f9; padding: 50px; display: flex; justify-content: center; }
+        .box { background: white; padding: 20px; border-radius: 8px; box-shadow: 0px 0px 10px rgba(0,0,0,0.1); width: 350px; }
+        
+        /* Size and design for input boxes and buttons */
+        input, select, button { width: 100%; padding: 10px; margin: 8px 0; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        button { background-color: #007bff; color: white; border: none; cursor: pointer; font-weight: bold; }
+        button:hover { background-color: #0056b3; }
+        
+        /* Style for the task list */
+        ul { list-style: none; padding: 0; }
+        li { background: #eee; padding: 10px; margin-top: 5px; border-radius: 4px; cursor: pointer; display: flex; justify-content: space-between; }
+        
+        /* This design will be active when a task is completed (adds a strikethrough) */
+        .done { text-decoration: line-through; color: gray; background-color: #d4edda; }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h2>Task Manager (OOP)</h2>
+        
+        <!-- User will write the task name here -->
+        <input type="text" id="taskTitle" placeholder="Write the task name...">
+        
+        <!-- Dropdown to select whom the task will be assigned to -->
+        <select id="empName">
+            <option value="Rahim">Rahim</option>
+            <option value="Karim">Karim</option>
+        </select>
+        
+        <!-- Button to add the task -->
+        <button id="addBtn">Add Task</button>
+
+        <!-- Tasks will be dynamically added here one after another via JavaScript -->
+        <ul id="taskList"></ul>
+    </div>
+
+    <!-- Our JavaScript file is linked here -->
+    <script src="app.js"></script>
+    
+</body>
+</html>
